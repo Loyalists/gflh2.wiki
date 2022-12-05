@@ -75,7 +75,7 @@
 > elrem
 
 * **[Room Clearing](https://twitter.com/GTO_Mason2/status/1390980727085223941)**
-> GTO_Mason2
+> ゴトー
 ***
 * Producer
 > Loyalists
