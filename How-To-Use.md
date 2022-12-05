@@ -12,3 +12,5 @@
 6. Open the **MODS** tab and load **GFL** mod.
 
 7. Have fun!
+
+![](https://github.com/Loyalists/gflh2/blob/main/assets/github/main_campaign.jpg?raw=true)
