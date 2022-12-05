@@ -1,5 +1,7 @@
 **Following links may contain NSFW contents, use them at your own risk.**
 
+***
+
 * **[AR Team](https://www.pixiv.net/artworks/86652699)**
 > uck_eck_uck 
 
@@ -68,6 +70,12 @@
 * **[Sangvis Units](https://emptyskk.gumroad.com/l/sangvisunits_pack1?layout=profile)**
 > empty
 
+***
+* **[記録のために](https://www.pixiv.net/artworks/71194018)**
+> elrem
+
+* **[Room Clearing](https://twitter.com/GTO_Mason2/status/1390980727085223941)**
+> GTO_Mason2
 ***
 * Producer
 > Loyalists
