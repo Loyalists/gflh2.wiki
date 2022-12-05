@@ -62,6 +62,9 @@
 * **[FNC](https://sketchfab.com/3d-models/girls-frontline-fnc-b279f4891679498293a06976f5fb6342)**
 > Loyalists
 
+* **[Ouroboros](https://www.pixiv.net/artworks/94696382)**
+> Salvation
+
 * **[Sangvis Units](https://emptyskk.gumroad.com/l/sangvisunits_pack1?layout=profile)**
 > empty
 
