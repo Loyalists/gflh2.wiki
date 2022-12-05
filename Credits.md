@@ -80,5 +80,5 @@
 * In-game video editing
 > Johnny
 
-* Special Thanks *
+* Special Thanks
 > fed
