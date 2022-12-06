@@ -1,4 +1,4 @@
-**Following links may contain NSFW contents, use them at your own risk.**
+**Following links may contain NSFW contents. Use them at your own risk.**
 
 ***
 
