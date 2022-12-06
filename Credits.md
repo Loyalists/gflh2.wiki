@@ -85,7 +85,7 @@
 
 > k7Ysh5A_4.1.
 
-* In-game video editing
+* Trailer
 > Johnny
 
 * Special Thanks
