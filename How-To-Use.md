@@ -5,7 +5,7 @@
 
 3. Download the latest [release](https://github.com/Loyalists/gflh2/releases/tag/1.0).
 
-4. Extract and copy the `gfl` folder from the latest release into the `mods` folder. If it doesn't exist create a `mods` folder in your **Call of Duty Modern Warfare 2 Campaign Remastered** folder, where MW2CR.exe is located.
+4. Extract the archive and copy the `gfl` folder from the latest release into the `mods` folder. If it doesn't exist create a `mods` folder in your **Call of Duty Modern Warfare 2 Campaign Remastered** folder, where MW2CR.exe is located.
 
 5. Launch the game with h2-mod.exe.
 
