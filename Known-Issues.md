@@ -8,3 +8,6 @@
 
 3. Crash again due to "**Create2DTexture(...) failed ...**" or "**IDXGISwapChain::Present failed: ...**" blahblah
 > [Common Issues](https://github.com/fedddddd/h2-mod#common-issues)
+
+4. According to some users, the game might crash when loading the mod when not launched with administator privileges.
+> Run h2-mod.exe as administrator.
